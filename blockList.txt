@@ -1988,3 +1988,4 @@
 ||jagex.com^$important
 ||gameograf.com^$important
 ||gamestop.com^$important
+||worldflightsimulator.com^$important
