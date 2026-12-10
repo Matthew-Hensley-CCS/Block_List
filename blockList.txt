@@ -1989,3 +1989,5 @@
 ||gameograf.com^$important
 ||gamestop.com^$important
 ||worldflightsimulator.com^$important
+||mineplay.io^$important
+
